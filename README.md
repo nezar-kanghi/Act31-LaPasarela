@@ -29,7 +29,7 @@ Con el frenado a 1000 el cubo se para donde se suelta la flecha lo cual lo hace 
 La aceleración a 800 hace que arranque casi al instante, con 190 había que esperar a que cogiera velocidad y daba una sensación muy lenta.
 La gravedad la cambie a 1000 para evitar que el cubo flote, con 500 cruzaba el salto sin esfuerzo, con la nueva gravedad el salto es mas firme y hay que tener mas claro cuando saltar.
 El salto lo reduje a 290 para así complementar a la gravedad y terminar de hacer el salto de la pasarela mas justo y razonable ya que antes con 365 de salto daba igual desde donde saltaras que casi siempre llegaba. 
-Por ultimo la velocidad máxima a 320 hace que sea mas fácil de control, con 400 era demasiado rapido para una pasarela tan corta.
+Por ultimo la velocidad máxima a 320 hace que sea mas fácil de controlar, con 400 era demasiado rapido para una pasarela tan corta.
 
 ## Uso de IA
 Use la IA para saber como organizar bien el README mediante títulos con ##
