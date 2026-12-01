@@ -3,8 +3,8 @@ extends CharacterBody2D
 @export var velocidad_maxima: float = 320
 @export var aceleracion: float = 800
 @export var frenado: float = 1000 #Añadimos 1000 de frenado para que no se resbale el cubo
-@export var gravedad: float = 800
-@export var velocidad_salto: float = 365
+@export var gravedad: float = 1000
+@export var velocidad_salto: float = 290
 
 @onready var salida: Vector2 = position
 
